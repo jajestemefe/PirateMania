@@ -9,6 +9,8 @@ first game-development specialization project at PJATK XRG.
 - [Gameplay trailer](https://www.youtube.com/watch?v=1iUrQG6dQVA)
 - [Full gameplay](https://www.youtube.com/watch?v=CrhpqqLarAk)
 
+![PirateMania Main Menu](Docs/Images/Screenshot 2026-11-21 160653.png)
+
 ## Features
 
 - Responsive platforming and melee combat
