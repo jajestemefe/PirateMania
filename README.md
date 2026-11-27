@@ -9,7 +9,7 @@ first game-development specialization project at PJATK XRG.
 - [Gameplay trailer](https://www.youtube.com/watch?v=1iUrQG6dQVA)
 - [Full gameplay](https://www.youtube.com/watch?v=CrhpqqLarAk)
 
-![PirateMania combat gameplay](Docs/Images/mainmenu.png)
+![PirateMania Main Menu](Docs/Images/mainmenu.png)
 
 ## Features
 
@@ -19,6 +19,8 @@ first game-development specialization project at PJATK XRG.
 - Collectibles, chests, potions, and interactive doors
 - Cinemachine camera transitions and screen shake
 - Visual combat feedback and effects
+
+![PirateMania Beach](Docs/Images/level1enter.png)
 
 ## My Contributions
 
@@ -31,11 +33,15 @@ I was responsible for:
 - Tilemaps and rule tiles
 - Coins, chests, potions, doors, and other interactive objects
 
+![PirateMania Dialogue](Docs/Images/dialogue.png)
+
 ## Team
 
 - Efe OZARSLAN — Programming
 - Dariy Efe BAIRAK — Programming
 - Ufuk Toprak BARAN — Art and design
+
+![PirateMania Level 2](Docs/Images/level2.png)
 
 ## Technology
 
@@ -44,11 +50,15 @@ I was responsible for:
 - Cinemachine
 - Unity Tilemaps and Rule Tiles
 
+![PirateMania Level 1](Docs/Images/level1.png)
+
 ## Project Scope
 
 This repository is a portfolio case study. The source code and Unity project
 remain private because PirateMania was developed as a collaborative school
 project.
+
+![PirateMania Level 2 Enter](Docs/Images/level2enter.png)
 
 Visual asset pack: Treasure Hunters by Pixel Frog.
 https://pixelfrog-assets.itch.io/treasure-hunters
